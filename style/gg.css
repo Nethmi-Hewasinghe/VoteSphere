@@ -1,0 +1,300 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+   /* background-color: #f9f9f9;*/
+
+    background-image: url(pure.jpg);
+    background-size: cover; /* Cover the entire screen */
+   background-repeat: no-repeat; /* Prevent the image from repeating */
+  /* background-position: up; /* Center the image */
+
+}
+
+
+header {
+    background-color: #333;
+   /* padding: 10px 20px;*/
+    color: white;
+}
+
+.nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.menu {
+    list-style-type: none;
+}
+
+.menu li {
+    display: inline;
+    margin-right: 20px;
+}
+
+.menu a {
+    
+    float: left;
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 11px 14px;
+    text-decoration: none;
+    font-size: 17px;
+    border-radius: 10px;
+      
+    color: white;
+    
+}
+.menu a:hover {
+        background-color: #ddd;
+        color: black;
+      }
+
+
+.profile img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+}
+
+/*.topic{
+    text-align: center;
+    font-size: 26px;
+    margin-left: 28%;
+    margin-right: 28%;
+    margin-top: 1%;
+    
+    border:  solid black;
+    background-color:#D3D3D3;
+    border-radius: 35px;
+}*/
+.line{
+    font-size: 30px;
+    text-align: center;
+    margin-top: -1%;
+}
+.content {
+    font-size: 20px;
+    text-align:left;
+   
+    padding: 15px;
+   /* margin-left: 0%;
+    margin-right: 1%;*/
+   
+    margin-top: -4%;
+
+}
+
+.instructions {
+
+   margin-left: 0%;
+    margin-right: 20%;
+   /* margin-bottom: 0px;*/
+    border-radius: 20px;
+    
+    background: transparent;
+    background-color: #D3D3D3;
+}
+
+.ballot-section {
+
+    margin-left: 0%;
+    margin-right: 75%;
+    margin-bottom: 20px;
+    border-radius: 20px;
+    background: transparent;
+    background-color: rgba(255,255,255,0.5);
+}
+
+#reviewTable {
+    width: 100%; 
+    margin-bottom: 20px;
+   
+}
+
+#reviewTable th, #reviewTable td {
+    border: 2px solid black;
+    background-color: lightgray;
+    padding: 8px;
+    text-align: center;
+    border-radius: 16px;
+}
+
+button {
+    background-color: green;
+    color: white;
+    padding: 25px;
+    border:#ddd;
+    cursor: pointer;
+    border-radius: 18px;
+    font-size: 20px;
+}
+
+.confirm-section {
+    display: none;
+    background-color: #f9f9f9;
+    padding: 10px;
+    margin-left: 25%;
+    margin-right: 25%;
+    border-radius: 30px;
+    
+    background-color: rgba(255,255,255,0.5);
+
+    text-align: center;
+}
+/*button section*/
+
+.button1{
+    
+    border-radius: 12px;
+    padding:16px 50px;
+    background-color: azure;
+    color: #000010;
+    text-align: center;
+    text-decoration: none;
+    font-size: 16px;
+    transition-duration: 0.4s;
+    cursor:pointer;
+    margin: 10px 40%;
+
+}
+
+.button1:hover{
+    background-color:#000010;
+    color: azure;
+    border-color: azure;
+
+
+}
+
+
+.button2{
+    padding:10px 20px;
+    margin:5% 30%;
+    width : 40%;
+}
+
+
+
+.button3{
+    color: #ffffff;
+    background-color: #000010;
+    border-color: azure;
+}
+
+.button3:hover{
+    background-color:#ffffff;
+    color: rgb(0, 0, 0);
+    border-color: rgb(0, 0, 0);
+
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: white;
+    color:black;
+    margin: 0;
+    padding: 0;
+}
+
+.reality-shows {
+    text-align: center;
+    padding: 20px;
+   
+       
+}
+
+h1 {
+    font-size: 2.5rem;
+    margin-bottom: 30px;
+}
+
+.show-container {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 20px;
+   
+   
+}
+
+.show-card {
+    background-color: #1f1f1f;
+    border-radius: 8px;
+    padding: 10px;
+    width: 300px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+    text-align: center;
+    color: white;
+
+   
+}
+
+.show-card img {
+    width: 100%;
+    border-radius: 8px;
+    
+}
+
+h2 {
+    font-size: 1.5rem;
+    margin: 15px 0;
+}
+
+.radio-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin: 15px 0;
+}
+
+.radio-buttons label {
+    color: #eee;
+    font-size: 0.9rem;
+    
+}
+
+.watch-button {
+    display: inline-block;
+    background-color: white;
+    color: #000;
+    padding: 10px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+    
+}
+
+.watch-button:hover {
+    background-color:lightskyblue;
+    border-color: azure;
+    
+}
+
+
+.footer{
+    color: black;
+    
+    
+}
+/* Simple Footer CSS */
+footer {
+    background-color: #333;
+    color: #fff;
+    text-align: center;
+    padding: 10px 0;
+    font-family: Arial, sans-serif;
+}
+
+footer a {
+    color: #fff;
+    margin: 0 10px;
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}

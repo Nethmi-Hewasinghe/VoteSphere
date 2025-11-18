@@ -1,0 +1,350 @@
+/* Global styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+        background-color: white;
+        background: linear-gradient(to right, white, #9cacdf);
+ }
+
+ header {
+    background-color: #333;
+    padding: 10px 20px;
+    color: white;
+}
+
+.nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.menu {
+    list-style-type: none;
+}
+
+.menu li {
+    display: inline;
+    margin-right: 20px;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+}
+
+.menu a {
+    float: left;
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+    font-size: 17px;
+    border-radius: 10px;
+  }
+
+.menu .disabled {
+    color: grey;
+    pointer-events: none;
+}
+
+.profile img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+}
+
+.menu a:hover {
+    background-color: white;
+    color: black;
+  }
+
+  .menu a.active {
+    background-color: white; 
+  }
+
+      .main-section {
+        text-align: center;
+        padding: 80px;
+        background-color: black;
+    }
+    
+    .main-section h2 {
+        color: whitesmoke;
+        font-size: 45px;
+        margin-bottom: 40px;
+    }
+    
+   /* Main Section */
+.main-section {
+    text-align: center;
+    padding: 60px 20px;
+    background-color: black;
+}
+
+.main-section h2 {
+    font-size: 2.2rem;
+    margin-bottom: 20px;
+}
+
+
+
+
+    .container {
+        display: flex;
+        flex-direction: row;
+        max-width: 1475px;
+        width: 100%;
+        margin: 20px;
+        padding: 40px;
+        background-color: #2E3D63; /* Slightly lighter background */
+        border-radius: 15px;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    }
+
+    
+/* Styling the form container */
+.form-container {
+    flex: 1;
+    padding-right: 30px;
+}
+
+h3 {
+    font-size: 40px;
+    margin-bottom: 40px;
+    color: white;
+}
+
+.form-group {
+    margin-bottom: 15px;
+    color: rgb(198, 198, 198);
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+input[type="text"],
+input[type="email"],
+textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    background-color: #F0F4FF;
+    color: #000;
+    font-size: 14px;
+}
+
+textarea {
+    resize: none;
+}
+
+button {
+    padding: 12px 20px;
+    background-color: #4A6CF7;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #3554d1;
+}
+
+
+/* Styling the contact info section */
+.contact-info {
+    flex: 1;
+    padding-left: 30px;
+}
+
+.contact-info p {
+    margin-bottom: 15px;
+    line-height: 1.6;
+}
+
+h4 {
+    font-size: 40px;
+    margin-bottom: 20px;
+    color: white;
+}
+
+.p1 {
+    font-size: 20px;
+    margin-bottom: 40px;
+    color: rgb(154, 154, 154);
+}
+
+
+strong {
+    font-weight: bold;
+    color: white;
+    font-size: 20px;
+}
+
+/* Social media icons */
+.social-media {
+    margin-top: 20px;
+}
+
+.social-media a {
+    display: inline-block;
+    margin-right: 15px;
+}
+
+.social-media a img {
+    width: 30px;
+    height: 30px;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .form-container, .contact-info {
+        padding: 0;
+    }
+}
+    
+   
+        #faq-section {
+                padding: 30px;
+                background-color: #fff;
+                margin: 20px auto;
+                width: 80%;
+                max-width: 1000px;
+                box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+                border-radius: 8px;
+                background-color: white;
+            }
+
+        .faq {
+                width: 100%;
+                max-width: 800px;
+                margin: auto;
+            }
+            
+            .faq h2 {
+                font-size: 24px;
+                text-align: center;
+                margin-bottom: 20px;
+            }
+            
+            .faq p {
+                text-align: center;
+                margin-bottom: 30px;
+                font-size: 16px;
+            }
+            
+            .faq-item {
+                margin-bottom: 10px;
+                border: 1px solid #ddd;
+                border-radius: 5px;
+                overflow: hidden;
+            }
+            
+            .accordion {
+                background-color: #f1f1f1;
+                color: #444;
+                cursor: pointer;
+                padding: 15px;
+                width: 100%;
+                border: none;
+                text-align: left;
+                outline: none;
+                font-size: 18px;
+                transition: 0.4s;
+            }
+            
+            .accordion:hover {
+                background-color: #ccc;
+            }
+            
+            .accordion.active {
+                background-color: #ccc;
+            }
+            
+            .panel {
+                padding: 15px;
+                display: none;
+                background-color: white;
+                border-top: 1px solid #ddd;
+            }
+            
+            .panel p {
+                font-size: 16px;
+                line-height: 1.6;
+            }
+
+    /* Support Section */
+    .support {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin-top: 20px;
+    }
+    
+    .support label {
+        margin-right: 10px;
+        font-size: 14px;
+    }
+    
+    .support input[type="text"] {
+        padding: 10px;
+        width: 50%;
+        border-radius: 4px;
+        border: 1px solid #ccc;
+    }
+    
+    .support button {
+        padding: 10px 15px;
+        margin-left: 10px;
+        border: none;
+        border-radius: 4px;
+        background-color: #333;
+        color: white;
+        cursor: pointer;
+    }
+    
+    .support button:hover {
+        background-color: #555;
+    }
+
+    .footer{
+        color: black;
+        
+        
+    }
+    /* Simple Footer CSS */
+    footer {
+        background-color: #333;
+        color: #fff;
+        text-align: center;
+        padding: 10px 0;
+        font-family: Arial, sans-serif;
+    }
+    
+    footer a {
+        color: #fff;
+        margin: 0 10px;
+        text-decoration: none;
+    }
+    
+    footer a:hover {
+        text-decoration: underline;
+    }

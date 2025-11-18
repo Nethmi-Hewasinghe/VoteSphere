@@ -1,0 +1,77 @@
+/* General Styling */
+body {
+    background-color: aliceblue;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    text-align: center;
+    padding: 10px;
+    background-color: rgba(0, 0, 0, 0.741);
+    color: #f9f9f9;
+}
+
+main {
+    padding: 20px;
+}
+
+form {
+    background-color: #fff;
+    padding: 30px 50px 30px 30px;
+    margin-bottom: 20px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    border-radius: 5px;
+    width: 70%;
+    margin-left: 12%;
+}
+
+form input,
+form textarea,
+form select {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+}
+
+form input[type="file"] {
+    padding: 0;
+}
+
+button {
+    padding: 10px 15px;
+    border: none;
+    background-color: #007bff;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-left: 45%;
+}
+
+h2 {
+    text-align: center;
+}
+
+/* Dropdown (Select) Styling */
+form select {
+    appearance: none;
+    -webkit-appearance: none; /* For Chrome */
+    -moz-appearance: none;    /* For Firefox */
+    background-color: #fff;
+    background-image: url('data:image/svg+xml;charset=US-ASCII,<svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 12 12"><path d="M6 9l-5-5h10z" fill="%23999"/></svg>');
+    background-repeat: no-repeat;
+    background-position: right 10px center;
+    background-size: 12px;
+    padding-right: 30px; /* Space for the down arrow */
+}
+
+form select:focus {
+    outline: none;
+    border-color: #007bff;
+}
+
+

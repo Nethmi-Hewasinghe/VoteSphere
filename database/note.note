@@ -1,0 +1,21 @@
+CREATE TABLE candidates (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    name VARCHAR(100) NOT NULL,
+    dob DATE NOT NULL,
+    email VARCHAR(100) NOT NULL,
+    contact VARCHAR(20) NOT NULL,
+    image VARCHAR(255) NOT NULL,
+    description TEXT
+);
+
+CREATE TABLE votes (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    name VARCHAR(255) NOT NULL,
+    email VARCHAR(255) NOT NULL,
+    description TEXT,
+    best_male_solo VARCHAR(255) NOT NULL,
+    best_female_solo VARCHAR(255) NOT NULL,
+    best_live_performance VARCHAR(255) NOT NULL,
+    fav_vocal_performance VARCHAR(255) NOT NULL,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
